@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+/* Dark mode: <html class="dark"> se chalta hai */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Colors CSS variables mein hain, isliye dark mode mein sab apne aap badal jaata hai */
+:root {
+  --paper: #eef2f7;
+  --surface: #ffffff;
+  --ink: #0f1b2d;
+  --muted: #53637b;
+  --line: #d6dde8;
+  --accent: #2b50ff;
+  --accent-ink: #ffffff;
+  --mark: #ffd84d;
+}
+
+.dark {
+  --paper: #0a111f;
+  --surface: #111a2e;
+  --ink: #e8eef8;
+  --muted: #94a4bd;
+  --line: #22304a;
+  --accent: #6f8dff;
+  --accent-ink: #0a111f;
+  --mark: #ffd84d;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-mark: var(--mark);
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+.cursor {
+  animation: blink 1s steps(1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .cursor {
+    animation: none;
+  }
+}
