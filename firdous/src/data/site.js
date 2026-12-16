@@ -1,13 +1,14 @@
 // Sab personal info yahin se change hoti hai. Components ko touch karne ki zaroorat nahi.
 export const site = {
-  name: "Your Name",
+  name: "Firdous Ansari",
   role: "Frontend Developer",
   tagline:
     "I build fast, readable interfaces with React and Next.js, and I like shipping small real projects more than finishing tutorials.",
   email: "you@example.com",
-  github: "https://github.com/your-username",
-  linkedin: "https://www.linkedin.com/in/your-username",
-  resume: "/resume.pdf",
+  github: "https://github.com/firdous362",
+  linkedin: "https://www.linkedin.com/in/firdous-asnari-54806538b",
+  resume: "/resume.pdf",       
+  
   typedWords: ["React interfaces", "Next.js apps", "Tailwind CSS layouts", "clean components"],
   nav: [
     { label: "About", href: "#about" },

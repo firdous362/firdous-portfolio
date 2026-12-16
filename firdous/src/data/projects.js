@@ -2,43 +2,43 @@
 // tone: preview panel ka color (accent | mark | ink)
 export const projects = [
   {
-    id: "collectpro",
-    title: "CollectPro",
+    id: "school management of ERP",
+    title: "school management of ERP",
     description:
-      "A collections management dashboard with a clean sidebar layout, summary cards and tables. Built as a full SaaS-style product.",
-    tags: ["Next.js", "Tailwind CSS", "React"],
+      "A school management app to handale school work in one place .It has a clean, reponsive with smooth animation ",
+    tags: ["Next.js", "Tailwind CSS", "React", "Animation"],
     live: "#",
     repo: "#",
     tone: "accent",
   },
   {
     id: "weather",
-    title: "Weather Now",
+    title: "Weather App",
     description:
-      "Search any city and see the current weather and a 5 day forecast. Handles loading, empty and error states properly.",
-    tags: ["React", "OpenWeatherMap API", "Tailwind CSS"],
+      "Search any city and see the current weather.Bulit with a simple interface thaat work well on mobile and desktop",
+    tags: ["HTML","CSS", "OpenWeatherMap API", "Tailwind CSS","react"],
     live: "#",
     repo: "#",
     tone: "mark",
   },
   {
-    id: "movies",
-    title: "Movie Finder",
+    id: "E-commerce",
+    title: "E-commerce Website",
     description:
-      "Search movies, open a details page and browse with pagination. Data comes from the TMDB API through a Next.js route handler.",
-    tags: ["Next.js", "TMDB API", "Route Handlers"],
-    live: "#",
-    repo: "#",
+      "An online shopping website where users can browse products in an easy layout. It is responsive and has simple animations.",
+    tags: ["React", "JavaScript", "CSS", "Animation"],
+    live: "",
+    repo: "",
     tone: "ink",
   },
   {
-    id: "tasks",
-    title: "Task Board",
+    id: "netflix-clone",
+    title: "Netflix Clone",
     description:
-      "A full-stack task manager with login, a database and create, edit and delete flows.",
-    tags: ["Next.js", "MongoDB", "Auth"],
-    live: "#",
-    repo: "#",
+      "A Netflix-style movie browsing page with a banner and rows of movie posters. Made to practise layouts, hover effects and animations.",
+    tags: ["HTML", "CSS", "JavaScript", "React"],
+    live: "",
+    repo: "",
     tone: "accent",
   },
 ];

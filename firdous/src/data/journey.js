@@ -2,10 +2,9 @@
 export const journey = [
   {
     when: "Now",
-    title: "Building CollectPro",
+    title: "Building a School ERP",
     place: "Personal project",
-    text: "A SaaS-style dashboard in Next.js and Tailwind, with every section as its own component.",
-  },
+    text: "An all-in-one school management app in Next.js and Tailwind, with reusable components and animations.",  },
   {
     when: "Before that",
     title: "Moved from React to Next.js",

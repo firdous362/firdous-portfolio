@@ -4,9 +4,9 @@ import { GithubIcon, LinkedinIcon, MailIcon } from "./Icons";
 
 export default function Contact() {
   const links = [
-    { label: site.email, href: `mailto:${site.email}`, Icon: MailIcon },
-    { label: "GitHub", href: site.github, Icon: GithubIcon },
-    { label: "LinkedIn", href: site.linkedin, Icon: LinkedinIcon },
+    { label: site.email, href:"mailto:asnarifirdous@gmail.com", Icon: MailIcon },
+    { label: "GitHub", href: "https://github.com/firdous362" , Icon: GithubIcon },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/firdous-asnari-54806538b", Icon: LinkedinIcon },
   ];
 
   return (

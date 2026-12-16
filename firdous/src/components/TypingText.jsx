@@ -10,11 +10,6 @@ export default function TypingText({ words }) {
   const [deleting, setDeleting] = useState(false);
 
   useEffect(() => {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      setText(words[0]);
-      return;
-    }
-
     const word = words[index % words.length];
     const delay = deleting ? 40 : text === word ? 1400 : 80;
 
